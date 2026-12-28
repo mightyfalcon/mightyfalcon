@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440">
+  <defs>
+    <pattern id="mg2" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2DDD3" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="MG2" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#mg2)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#CDC8BD" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Continuous Bone Paper Sheet -->
+  <rect x="0" y="0" width="1000" height="440" fill="#F6F4EE"/>
+  <rect x="0" y="0" width="1000" height="440" fill="url(#MG2)"/>
+  <rect x="1" y="1" width="998" height="438" fill="none" stroke="#19191C" stroke-width="2"/>
+
+  <!-- Section Title Plate -->
+  <rect x="31" y="23" width="286" height="28" fill="#19191C"/>
+  <rect x="27" y="19" width="286" height="28" fill="#19191C" stroke="#19191C" stroke-width="1.8"/>
+  <text x="40" y="37" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#FBBF24">
+    [02] FEATURED BLUEPRINT
+  </text>
+  <rect x="321" y="19" width="12" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+  <text x="970" y="37" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="10" letter-spacing="1" fill="#5A5A62">
+    SEC 02 // PRIVATE SOURCE · PUBLIC RELEASES
+  </text>
+
+  <!-- ═══ FULL-WIDTH CARD: AXIOM (Non-Sensitive Overview) ═══ -->
+  <g transform="translate(27, 64)">
+    <rect x="5" y="5" width="942" height="350" fill="#19191C"/>
+    <rect x="0" y="0" width="942" height="350" fill="#FAF8F5" stroke="#19191C" stroke-width="2"/>
+
+    <!-- Top Dark Spec Header -->
+    <rect x="0" y="0" width="942" height="36" fill="#19191C"/>
+    <circle cx="18" cy="18" r="4.5" fill="#EF4444"/>
+    <text x="31" y="22" font-family="'Space Mono', ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.3" fill="#FAF8F5">
+      BP-01 // AXIOM
+    </text>
+    <rect x="814" y="8" width="116" height="20" fill="#FBBF24"/>
+    <text x="872" y="22" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#19191C">PRIVATE · v8.x</text>
+
+    <!-- Title & Emblem -->
+    <g transform="translate(22, 46) scale(0.16)">
+      <path d="M106 26 L176 186 H136 L106 116 L76 186 H36 L106 26 Z" fill="#19191C"/>
+      <path d="M100 20 L170 180 H130 L100 110 L70 180 H30 L100 20 Z" fill="#4F46E5" stroke="#19191C" stroke-width="5" stroke-linejoin="miter"/>
+      <path d="M100 20 L100 46" stroke="#19191C" stroke-width="3.6" stroke-linecap="square"/>
+      <path d="M100 134 L100 162" stroke="#19191C" stroke-width="3.6" stroke-linecap="square"/>
+      <path d="M104 49 L134 79 C134 109 119 129 104 139 C89 129 74 109 74 79 L104 49 Z" fill="#19191C"/>
+      <path d="M100 45 L130 75 C130 105 115 125 100 135 C85 125 70 105 70 75 L100 45 Z" fill="#FBBF24" stroke="#19191C" stroke-width="4.4" stroke-linejoin="miter"/>
+      <path d="M100 75 C94.5 75 90 79.5 90 85 C90 88.8 92.1 92.1 95.2 93.8 L92.8 115 H107.2 L104.8 93.8 C107.9 92.1 110 88.8 110 85 C110 79.5 105.5 75 100 75 Z" fill="#FFFFFF" stroke="#19191C" stroke-width="3.4" stroke-linejoin="miter"/>
+      <circle cx="100" cy="20" r="5.5" fill="#FBBF24" stroke="#19191C" stroke-width="3"/>
+      <circle cx="130" cy="75" r="5" fill="#FFFFFF" stroke="#19191C" stroke-width="3"/>
+      <circle cx="151" cy="136" r="4.8" fill="#FBBF24" stroke="#19191C" stroke-width="2.8"/>
+      <circle cx="70" cy="75" r="5" fill="#FFFFFF" stroke="#19191C" stroke-width="3"/>
+      <circle cx="49" cy="136" r="4.8" fill="#FBBF24" stroke="#19191C" stroke-width="2.8"/>
+      <circle cx="100" cy="135" r="4.8" fill="#FFFFFF" stroke="#19191C" stroke-width="2.8"/>
+      <circle cx="100" cy="162" r="4.4" fill="#FBBF24" stroke="#19191C" stroke-width="2.8"/>
+    </g>
+    <text x="62" y="72" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="26" font-weight="800" fill="#19191C">Axiom</text>
+
+    <!-- Tagline bar -->
+    <rect x="24" y="88" width="894" height="40" fill="#EAE7E0" stroke="#19191C" stroke-width="1.3"/>
+    <rect x="24" y="88" width="6" height="40" fill="#4F46E5"/>
+    <text x="40" y="106" font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#19191C">Zero-Knowledge Encrypted Digital Vault</text>
+    <text x="40" y="121" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" fill="#5A5A62">NON-SENSITIVE OVERVIEW · PROPRIETARY CLIENT · ANDROID · LINUX · WINDOWS</text>
+
+    <!-- Stack Tags -->
+    <g transform="translate(24, 142)" font-family="'Space Mono', ui-monospace, monospace" font-size="9.5" font-weight="700">
+      <rect x="0" y="0" width="86" height="22" fill="#4F46E5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="43" y="14.5" text-anchor="middle" fill="#FAF8F5">Flutter 3</text>
+      <rect x="94" y="0" width="78" height="22" fill="#FBBF24" stroke="#19191C" stroke-width="1.2"/>
+      <text x="133" y="14.5" text-anchor="middle" fill="#19191C">Rust FFI</text>
+      <rect x="180" y="0" width="94" height="22" fill="#FAF8F5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="227" y="14.5" text-anchor="middle" fill="#19191C">Riverpod 3</text>
+      <rect x="282" y="0" width="68" height="22" fill="#FAF8F5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="316" y="14.5" text-anchor="middle" fill="#19191C">TFLite</text>
+      <rect x="358" y="0" width="92" height="22" fill="#19191C"/>
+      <text x="404" y="14.5" text-anchor="middle" fill="#FAF8F5">Biometrics</text>
+      <rect x="458" y="0" width="94" height="22" fill="#FAF8F5" stroke="#19191C" stroke-width="1.2"/>
+      <text x="505" y="14.5" text-anchor="middle" fill="#19191C">Shorebird</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="24" y1="178" x2="918" y2="178" stroke="#CDC8BD" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+    <!-- Two-Column Highlights -->
+    <g font-family="'Space Grotesk', 'Segoe UI', sans-serif" font-size="12" fill="#19191C">
+      <!-- Left column -->
+      <rect x="24" y="196" width="6" height="6" fill="#4F46E5"/>
+      <text x="38" y="203"><tspan font-weight="700">Privacy-First Boundary</tspan> — Client-side encryption</text>
+      <text x="38" y="219" fill="#5A5A62">before leaving the device; remote stores hold opaque blobs.</text>
+
+      <rect x="24" y="236" width="6" height="6" fill="#4F46E5"/>
+      <text x="38" y="243"><tspan font-weight="700">Hybrid Flutter + Rust Core</tspan> — Fluid UI paired with</text>
+      <text x="38" y="259" fill="#5A5A62">a compiled native core via flutter_rust_bridge FFI.</text>
+
+      <rect x="24" y="276" width="6" height="6" fill="#4F46E5"/>
+      <text x="38" y="283"><tspan font-weight="700">Hardware-Assisted Trust</tspan> — Platform secure storage</text>
+      <text x="38" y="299" fill="#5A5A62">&amp; enclave integration across mobile and desktop.</text>
+
+      <!-- Right column -->
+      <rect x="492" y="196" width="6" height="6" fill="#FBBF24" stroke="#19191C" stroke-width="0.9"/>
+      <text x="506" y="203"><tspan font-weight="700">Tiered Security &amp; Zero-Cache</tspan> — Flexible isolation</text>
+      <text x="506" y="219" fill="#5A5A62">modes with no persistent plaintext metadata caching.</text>
+
+      <rect x="492" y="236" width="6" height="6" fill="#FBBF24" stroke="#19191C" stroke-width="0.9"/>
+      <text x="506" y="243"><tspan font-weight="700">On-Device AI &amp; 8-Theme Engine</tspan> — TFLite document</text>
+      <text x="506" y="259" fill="#5A5A62">scanning plus Draftsman Axon, Material 3 &amp; Glass themes.</text>
+
+      <rect x="492" y="276" width="6" height="6" fill="#FBBF24" stroke="#19191C" stroke-width="0.9"/>
+      <text x="506" y="283"><tspan font-weight="700">Automated Releases &amp; OTA</tspan> — Multi-platform CI</text>
+      <text x="506" y="299" fill="#5A5A62">builds with SHA-256 verification and Shorebird patching.</text>
+    </g>
+
+    <!-- Bottom Sensitivity Footer Bar -->
+    <rect x="24" y="314" width="894" height="24" fill="#F6F4EE" stroke="#19191C" stroke-width="1.2"/>
+    <text x="36" y="330" font-family="'Space Mono', ui-monospace, monospace" font-size="9" font-weight="700" fill="#EF4444">NOTE // CONFIDENTIALITY:</text>
+    <text x="198" y="330" font-family="'Space Mono', ui-monospace, monospace" font-size="9" fill="#5A5A62">Cryptographic internals, formats, parameters &amp; source code remain private.</text>
+  </g>
+</svg>

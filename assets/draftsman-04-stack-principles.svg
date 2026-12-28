@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="446" viewBox="0 0 1000 446">
+  <defs>
+    <pattern id="mg4" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#E2DDD3" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="MG4" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#mg4)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#CDC8BD" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Continuous Bone Paper Sheet -->
+  <rect x="0" y="0" width="1000" height="446" fill="#F6F4EE"/>
+  <rect x="0" y="0" width="1000" height="446" fill="url(#MG4)"/>
+  <rect x="1" y="1" width="998" height="444" fill="none" stroke="#19191C" stroke-width="2"/>
+
+  <!-- Section [04] Title Plate -->
+  <rect x="31" y="23" width="320" height="28" fill="#19191C"/>
+  <rect x="27" y="19" width="320" height="28" fill="#FBBF24" stroke="#19191C" stroke-width="1.8"/>
+  <text x="40" y="37" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.3" fill="#19191C">
+    [04] TOOLING &amp; MATERIAL BILL
+  </text>
+  <rect x="355" y="19" width="12" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+  <text x="970" y="37" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="10" letter-spacing="1" fill="#5A5A62">
+    SEC 04 // VERIFIED STACK
+  </text>
+
+  <!-- 3-Column BOM Sheet -->
+  <!-- Col 1: UI & LANGUAGES -->
+  <g transform="translate(27, 62)">
+    <rect x="4" y="4" width="300" height="142" fill="#19191C"/>
+    <rect x="0" y="0" width="300" height="142" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="300" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.6"/>
+    <text x="14" y="18" font-family="'Space Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.1" fill="#FAF8F5">A // LANGUAGES &amp; UI</text>
+    <g transform="translate(14, 42)" font-family="'Space Mono', ui-monospace, monospace" font-size="10.2" font-weight="700">
+      <rect x="0" y="0" width="84" height="28" fill="#F6F4EE" stroke="#19191C" stroke-width="1.3"/>
+      <text x="42" y="18" text-anchor="middle" fill="#19191C">Flutter</text>
+      <rect x="94" y="0" width="84" height="28" fill="#F6F4EE" stroke="#19191C" stroke-width="1.3"/>
+      <text x="136" y="18" text-anchor="middle" fill="#19191C">Dart</text>
+      <rect x="188" y="0" width="84" height="28" fill="#FBBF24" stroke="#19191C" stroke-width="1.3"/>
+      <text x="230" y="18" text-anchor="middle" fill="#19191C">Rust</text>
+
+      <rect x="0" y="40" width="84" height="28" fill="#EAE7E0" stroke="#19191C" stroke-width="1.3"/>
+      <text x="42" y="58" text-anchor="middle" fill="#19191C">Python</text>
+      <rect x="94" y="40" width="84" height="28" fill="#EAE7E0" stroke="#19191C" stroke-width="1.3"/>
+      <text x="136" y="58" text-anchor="middle" fill="#19191C">Riverpod</text>
+      <rect x="188" y="40" width="84" height="28" fill="#19191C"/>
+      <text x="230" y="58" text-anchor="middle" fill="#FAF8F5">Material 3</text>
+    </g>
+    <text x="14" y="130" font-family="'Space Mono', ui-monospace, monospace" font-size="8.8" fill="#5A5A62">TARGET: 6 OS FROM SINGLE REPOS</text>
+  </g>
+
+  <!-- Col 2: BACKEND, FFI & DATA -->
+  <g transform="translate(348, 62)">
+    <rect x="4" y="4" width="300" height="142" fill="#19191C"/>
+    <rect x="0" y="0" width="300" height="142" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="300" height="28" fill="#19191C"/>
+    <text x="14" y="18" font-family="'Space Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.1" fill="#FBBF24">B // BACKEND &amp; BRIDGES</text>
+    <g transform="translate(14, 42)" font-family="'Space Mono', ui-monospace, monospace" font-size="10.2" font-weight="700">
+      <rect x="0" y="0" width="130" height="28" fill="#F6F4EE" stroke="#19191C" stroke-width="1.3"/>
+      <text x="65" y="18" text-anchor="middle" fill="#19191C">Django REST</text>
+      <rect x="140" y="0" width="132" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.3"/>
+      <text x="206" y="18" text-anchor="middle" fill="#FAF8F5">JWT Auth</text>
+
+      <rect x="0" y="40" width="130" height="28" fill="#EAE7E0" stroke="#19191C" stroke-width="1.3"/>
+      <text x="65" y="58" text-anchor="middle" fill="#19191C">FRB / Rust FFI</text>
+      <rect x="140" y="40" width="132" height="28" fill="#FBBF24" stroke="#19191C" stroke-width="1.3"/>
+      <text x="206" y="58" text-anchor="middle" fill="#19191C">TFLite · PDF/CSV</text>
+    </g>
+    <text x="14" y="130" font-family="'Space Mono', ui-monospace, monospace" font-size="8.8" fill="#5A5A62">APIS · NATIVE INTEROP · REPORTING</text>
+  </g>
+
+  <!-- Col 3: SYSTEMS & TOOLING -->
+  <g transform="translate(669, 62)">
+    <rect x="4" y="4" width="300" height="142" fill="#19191C"/>
+    <rect x="0" y="0" width="300" height="142" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="300" height="28" fill="#EAE7E0" stroke="#19191C" stroke-width="1.6"/>
+    <circle cx="15" cy="14" r="3.5" fill="#EF4444"/>
+    <text x="24" y="18" font-family="'Space Mono', ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.1" fill="#19191C">C // OS &amp; TOOLING</text>
+    <g transform="translate(14, 42)" font-family="'Space Mono', ui-monospace, monospace" font-size="10.2" font-weight="700">
+      <rect x="0" y="0" width="84" height="28" fill="#19191C"/>
+      <text x="42" y="18" text-anchor="middle" fill="#FAF8F5">Ubuntu</text>
+      <rect x="94" y="0" width="84" height="28" fill="#F6F4EE" stroke="#19191C" stroke-width="1.3"/>
+      <text x="136" y="18" text-anchor="middle" fill="#19191C">Linux CLI</text>
+      <rect x="188" y="0" width="84" height="28" fill="#F6F4EE" stroke="#19191C" stroke-width="1.3"/>
+      <text x="230" y="18" text-anchor="middle" fill="#19191C">Bash</text>
+
+      <rect x="0" y="40" width="84" height="28" fill="#EAE7E0" stroke="#19191C" stroke-width="1.3"/>
+      <text x="42" y="58" text-anchor="middle" fill="#19191C">Git</text>
+      <rect x="94" y="40" width="84" height="28" fill="#EAE7E0" stroke="#19191C" stroke-width="1.3"/>
+      <text x="136" y="58" text-anchor="middle" fill="#19191C">GitHub</text>
+      <rect x="188" y="40" width="84" height="28" fill="#4F46E5" stroke="#19191C" stroke-width="1.3"/>
+      <text x="230" y="58" text-anchor="middle" fill="#FAF8F5">VS Code</text>
+    </g>
+    <text x="14" y="130" font-family="'Space Mono', ui-monospace, monospace" font-size="8.8" fill="#5A5A62">DAILY DRIVER · SCRIPT AUTOMATION</text>
+  </g>
+
+  <!-- Divider Line -->
+  <line x1="27" y1="226" x2="969" y2="226" stroke="#19191C" stroke-width="1.8"/>
+  <rect x="27" y="221" width="46" height="10" fill="#4F46E5" stroke="#19191C" stroke-width="1.4"/>
+  <rect x="78" y="221" width="16" height="10" fill="#FBBF24" stroke="#19191C" stroke-width="1.4"/>
+
+  <!-- Section [05] Title Plate -->
+  <rect x="31" y="246" width="300" height="28" fill="#19191C"/>
+  <rect x="27" y="242" width="300" height="28" fill="#19191C" stroke="#19191C" stroke-width="1.8"/>
+  <text x="40" y="260" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1.3" fill="#FAF8F5">
+    [05] DRAFTING PRINCIPLES
+  </text>
+  <rect x="335" y="242" width="12" height="28" fill="#EF4444" stroke="#19191C" stroke-width="1.8"/>
+  <text x="970" y="260" text-anchor="end" font-family="'Space Mono', ui-monospace, monospace" font-size="10" letter-spacing="1" fill="#5A5A62">
+    SEC 05 // P01–P04
+  </text>
+
+  <!-- 4 Principle Cards (2x2) -->
+  <g transform="translate(27, 284)">
+    <rect x="4" y="4" width="461" height="62" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="62" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="48" height="62" fill="#4F46E5" stroke="#19191C" stroke-width="1.8"/>
+    <text x="24" y="36" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#FAF8F5">P01</text>
+    <text x="62" y="25" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#19191C">Privacy by Default</text>
+    <text x="62" y="44" font-family="'Space Grotesk', sans-serif" font-size="11.2" fill="#5A5A62">Treat transport &amp; storage as untrusted; keep boundaries explicit.</text>
+  </g>
+
+  <g transform="translate(508, 284)">
+    <rect x="4" y="4" width="461" height="62" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="62" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="48" height="62" fill="#FBBF24" stroke="#19191C" stroke-width="1.8"/>
+    <text x="24" y="36" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#19191C">P02</text>
+    <text x="62" y="25" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#19191C">Design Systems &gt; Ad-Hoc UI</text>
+    <text x="62" y="44" font-family="'Space Grotesk', sans-serif" font-size="11.2" fill="#5A5A62">Invest in shared tokens, theme contracts &amp; sharp reusable primitives.</text>
+  </g>
+
+  <g transform="translate(27, 362)">
+    <rect x="4" y="4" width="461" height="62" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="62" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="48" height="62" fill="#19191C"/>
+    <text x="24" y="36" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#FBBF24">P03</text>
+    <text x="62" y="25" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#19191C">Resilient State &amp; APIs</text>
+    <text x="62" y="44" font-family="'Space Grotesk', sans-serif" font-size="11.2" fill="#5A5A62">Typed errors, predictable Riverpod graphs &amp; auto-recovery paths.</text>
+  </g>
+
+  <g transform="translate(508, 362)">
+    <rect x="4" y="4" width="461" height="62" fill="#19191C"/>
+    <rect x="0" y="0" width="461" height="62" fill="#FAF8F5" stroke="#19191C" stroke-width="1.8"/>
+    <rect x="0" y="0" width="48" height="62" fill="#EAE7E0" stroke="#19191C" stroke-width="1.8"/>
+    <text x="24" y="36" text-anchor="middle" font-family="'Space Mono', ui-monospace, monospace" font-size="12" font-weight="700" fill="#19191C">P04</text>
+    <text x="62" y="25" font-family="'Space Grotesk', sans-serif" font-size="13" font-weight="700" fill="#19191C">Build Real Utility</text>
+    <text x="62" y="44" font-family="'Space Grotesk', sans-serif" font-size="11.2" fill="#5A5A62">Ship tools for tangible workflows — lab desks to secure vaults.</text>
+  </g>
+</svg>
